@@ -28,6 +28,15 @@ A SELinux rule-injection deadlock in the new KernelSU Next fork (it
 would hang the kernel on boot whenever Zygisk added its own SELinux
 rules) was found and fixed; see `patches/`.
 
+## Sources
+
+- [Samsung Open Source](https://opensource.samsung.com/main) — stock kernel source reference
+- [KernelSU-Next (legacy-susfs-v2)](https://github.com/sidex15/KernelSU-Next) — root/kernel integration
+- [SUSFS4KSU](https://gitlab.com/simonpunk/susfs4ksu/-/tree/kernel-4.14) — original SUSFS, used to identify and remove the old v1.5.5 code
+- [SUSFS v2.1.0 patch + hook script (NonGKI_Kernel_Build_2nd)](https://github.com/JackA1ltman/NonGKI_Kernel_Build_2nd) — the actual SUSFS 2.1.0 patch applied in this repo
+- [AnyKernel3](https://github.com/osm0sis/AnyKernel3) — flashable zip template
+- Compiled with Clang `clang-r383902b` (Google's prebuilt, used as a substitute for Qualcomm's Clang 10) and GCC 4.9 ([LineageOS/android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9](https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9))
+
 ## Installing
 
 Flashable builds (TWRP zip, `boot.img`, Odin `.tar.md5`) are published
