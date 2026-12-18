@@ -1,0 +1,16 @@
+/out/
+/toolchain/
+*.o
+*.cmd
+*.ko
+*.a
+.version
+Module.symvers
+modules.builtin*
+System.map
+vmlinux*
+include/generated/
+include/config/
+*.rej
+*.orig
+*.tar.gz

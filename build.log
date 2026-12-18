@@ -1,0 +1,145 @@
+mkdir: cannot create directory ‘out’: File exists
+make: Entering directory '/home/ismet/kernel/r5q-new'
+make[1]: Entering directory '/home/ismet/kernel/r5q-new/out'
+  GEN     ./Makefile
+drivers/samsung/debug/Kconfig:4:warning: ignoring type redefinition of 'SEC_DEBUG' from 'tristate' to 'boolean'
+drivers/samsung/debug/Kconfig:30:warning: defaults for choice values not supported
+drivers/samsung/debug/Kconfig:36:warning: defaults for choice values not supported
+arch/arm64/configs/r5q_eur_open_defconfig:6941:warning: unexpected data:  
+KCONFIG_VARIANT((null))
+KCONFIG_DEBUG((null))
+#
+# configuration written to .config
+#
+make[1]: Leaving directory '/home/ismet/kernel/r5q-new/out'
+make: Leaving directory '/home/ismet/kernel/r5q-new'
+make: Entering directory '/home/ismet/kernel/r5q-new'
+make[1]: Entering directory '/home/ismet/kernel/r5q-new/out'
+/bin/sh: 1: Syntax error: "(" unexpected
+make[1]: secgetspf: No such file or directory
+  GEN     ./Makefile
+scripts/kconfig/conf  --silentoldconfig Kconfig
+drivers/samsung/debug/Kconfig:4:warning: ignoring type redefinition of 'SEC_DEBUG' from 'tristate' to 'boolean'
+drivers/samsung/debug/Kconfig:30:warning: defaults for choice values not supported
+drivers/samsung/debug/Kconfig:36:warning: defaults for choice values not supported
+/bin/sh: 1: Syntax error: "(" unexpected
+make[1]: secgetspf: No such file or directory
+  CHK     include/config/kernel.release
+  GEN     ./Makefile
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+cp: cannot stat '../../../system/core/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+cp: cannot stat '../../../system/logging/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+cp: cannot stat '../../system/core/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+kperfmon_DUMMY=""
+-- KernelSU-Next Git repo detected at: /home/ismet/kernel/r5q-new/KernelSU-Next
+-- KernelSU-Next version: 33225
+-- KernelSU-Next tag: v3.4.0-legacy-susfs-v2
+-- KernelSU-Next Manager signature size: 0x3e6
+-- KernelSU-Next Manager signature hash: 79e590113c4c4c0c222978e413a5faa801666957b1212a328e46c00c69821bf7
+-- KernelSU-Next: Hook mode: Manual
+-- KSU_NEXT: fallthrough in compiler_attributes.h not found
+
+-- SUSFS_VERSION: v2.1.0
+  Using .. as source for kernel
+  CHK     scripts/mod/devicetable-offsets.h
+make[5]: secgetspf: No such file or directory
+  CHK     include/generated/timeconst.h
+  CHK     include/generated/bounds.h
+  CHK     include/generated/asm-offsets.h
+  CALL    ../scripts/checksyscalls.sh
+  CHK     include/generated/compile.h
+  CC      kernel/locking/mutex.o
+  CC      mm/page_alloc.o
+  CC      kernel/sched/psi.o
+  CC      mm/vmscan.o
+  CC      block/genhd.o
+  AR      kernel/locking/built-in.o
+  AR      kernel/sched/built-in.o
+  GZIP    kernel/config_data.gz
+  CHK     kernel/config_data.h
+  AR      kernel/built-in.o
+  CC      drivers/cpufreq/cpufreq.o
+  AR      block/built-in.o
+  AR      drivers/cpufreq/built-in.o
+  AR      mm/built-in.o
+cp: cannot stat '../../../system/core/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+cp: cannot stat '../../../system/logging/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+cp: cannot stat '../../system/core/liblog/include/log/perflog.h': No such file or directory
+kperfmon_DUMMY=""
+kperfmon_DUMMY=""
+-- KernelSU-Next Git repo detected at: /home/ismet/kernel/r5q-new/KernelSU-Next
+-- KernelSU-Next version: 33225
+-- KernelSU-Next tag: v3.4.0-legacy-susfs-v2
+-- KernelSU-Next Manager signature size: 0x3e6
+-- KernelSU-Next Manager signature hash: 79e590113c4c4c0c222978e413a5faa801666957b1212a328e46c00c69821bf7
+  CC      drivers/kperfmon/kperfmon.o
+-- KernelSU-Next: Hook mode: Manual
+-- KSU_NEXT: fallthrough in compiler_attributes.h not found
+
+-- SUSFS_VERSION: v2.1.0
+  CC      drivers/kernelsu/selinux/rules.o
+  CC      drivers/kernelsu/selinux/sepolicy.o
+  AR      drivers/kperfmon/built-in.o
+  AR      drivers/kernelsu/kernelsu.o
+  AR      drivers/kernelsu/built-in.o
+make[5]: secgetspf: No such file or directory
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+  CC      drivers/net/wireless/qualcomm/wcn39xx/qcacld-3.0/core/hdd/src/wlan_hdd_main.o
+  AR      drivers/net/wireless/qualcomm/wcn39xx/qcacld-3.0/wlan.o
+  AR      drivers/net/wireless/qualcomm/wcn39xx/qcacld-3.0/built-in.o
+  AR      drivers/net/wireless/built-in.o
+  AR      drivers/net/built-in.o
+  AR      drivers/built-in.o
+  CC      techpack/audio/ipc/apr.o
+  CC      techpack/audio/ipc/apr_v2.o
+  CC      techpack/audio/ipc/apr_tal_rpmsg.o
+  CC      techpack/audio/ipc/wcd-dsp-glink.o
+  AR      techpack/audio/ipc/apr_dlkm.o
+  AR      techpack/audio/ipc/wglink_dlkm.o
+  AR      techpack/audio/ipc/built-in.o
+  AR      techpack/audio/built-in.o
+  AR      techpack/built-in.o
+  GEN     .version
+  CHK     include/generated/compile.h
+  UPD     include/generated/compile.h
+  CC      init/version.o
+  AR      init/built-in.o
+  AR      built-in.o
+  LD      vmlinux.o
+  MODPOST vmlinux.o
+WARNING: EXPORT symbol "gsi_write_channel_scratch" [vmlinux] version generation failed, symbol will not be versioned.
+  KSYM    .tmp_kallsyms1.o
+  KSYM    .tmp_kallsyms2.o
+  LD      vmlinux
+  SORTEX  vmlinux
+  SYSMAP  System.map
+  FIPS : Generating hmac of crypto and updating vmlinux... 
+HMAC for "crypto" module is: b'11e428c79a3732249122f1a27804ba9de2920b0c0ddcb55a21cecba9eced8b7b'
+FIPS integrity procedure has been finished for crypto
+  OBJCOPY arch/arm64/boot/Image
+  Building modules, stage 2.
+  MODPOST 10 modules
+WARNING: EXPORT symbol "gsi_write_channel_scratch" [vmlinux] version generation failed, symbol will not be versioned.
+make[1]: Leaving directory '/home/ismet/kernel/r5q-new/out'
+make: Leaving directory '/home/ismet/kernel/r5q-new'
